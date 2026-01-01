@@ -1,0 +1,32 @@
+div {
+    background-color: rgb(45, 113, 239);
+    color: white;
+    text-align: center;
+}
+h2 {
+    color: rgb(80, 111, 148);
+
+}
+.title_2 {
+    color: rgb(101, 209, 255);
+}
+ul {
+    list-style: none;
+}
+li:hover {
+    color: aqua;
+}
+.luuY {
+    color: red;
+}
+a {
+    font-size: 20px;
+    color: blue;
+}
+.footer {
+    background-color: rgb(77, 134, 239);
+    color: white;
+    text-align: center;
+    font-weight: 200;
+    font-size: 40px;
+}

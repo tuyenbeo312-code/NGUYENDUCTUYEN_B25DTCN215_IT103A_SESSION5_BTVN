@@ -1,0 +1,13 @@
+* {
+    text-align: center;
+    line-height: 1.5;
+}
+h2 {
+    color: #1e90ff;
+}
+button {
+    background-color:#00bfff;
+}
+input, textarea {
+    border-color:  #1e90ff;
+}

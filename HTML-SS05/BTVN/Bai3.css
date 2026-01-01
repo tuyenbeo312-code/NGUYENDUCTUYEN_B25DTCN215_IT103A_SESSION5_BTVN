@@ -1,0 +1,14 @@
+*{
+    background-color: #f4f4f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    color:  #1e90ff;
+}
+.title_3 {
+    text-align: center;
+    line-height: 1;
+}
+.demo1 {
+    text-decoration: line-through;
+}
